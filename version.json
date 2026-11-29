@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/JimmyCHapelle/AppBLoodledger/releases/latest/download/app-debug.apk",
-  "notes": "Première version"
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.2.0/app-debug.apk",
+  "notes": "Première mise à jour automatique"
 }
