@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "apkUrl": "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.3.0/app-debug.apk",
-  "notes": "Corrections de fiches d'unités"
+  "versionCode": 5,
+  "versionName": "1.4.0",
+  "apkUrl": "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.4.0/app-debug.apk",
+  "notes": "Correction de l'éligibilité des améliorations Death Guard"
 }
