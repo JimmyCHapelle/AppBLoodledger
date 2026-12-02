@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.4.0/app-debug.apk",
-  "notes": "Correction de l'éligibilité des améliorations Death Guard"
+  "versionCode": 6,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.5.0/app-debug.apk",
+  "notes": "Retrait des détachements Boarding Actions"
 }
