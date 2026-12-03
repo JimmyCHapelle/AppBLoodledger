@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5.0",
-  "apkUrl": "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.5.0/app-debug.apk",
-  "notes": "Retrait des détachements Boarding Actions"
+  "versionCode": 7,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.6.0/app-debug.apk",
+  "notes": "Correction des prix Astra et Nécrons, Core Stratagem New Orders, marquage Legends"
 }
