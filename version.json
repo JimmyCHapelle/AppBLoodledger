@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.8.0",
-  "apkUrl": "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.8.0/app-debug.apk",
+  "versionCode": 11,
+  "versionName": "1.9.0",
+  "apkUrl": "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.9.0/app-debug.apk",
   "notes": "Ajout des Orks, données V11, refonte équipement, Leaders et Warlord, nouveau design des fiches"
 }
