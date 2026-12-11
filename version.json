@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.8.1",
-  "apkUrl": "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.8.1/app-debug.apk",
-  "notes": "Thème Thousand Sons par défaut, choix du thème dans Outils, refonte du mode clair"
+  "versionCode": 12,
+  "versionName": "1.8.2",
+  "apkUrl": "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.8.2/app-debug.apk",
+  "notes": "Mode clair : bandeaux de rubriques et cartes mieux détachées du fond"
 }
