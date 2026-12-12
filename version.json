@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.8.3",
-  "apkUrl": "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.8.3/app-debug.apk",
-  "notes": "Filtres Phase/Tour des stratagèmes, composition Simple/Étendu, bandeau de détachement, Death Guard vérifiée"
+    "versionCode":  14,
+    "versionName":  "1.8.4",
+    "apkUrl":  "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.8.4/app-debug.apk",
+    "notes":  "Stratagèmes de base repliés, fiches V11, correctifs Orks et nombreux bugs corrigés"
 }
