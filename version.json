@@ -1,6 +1,6 @@
 {
-    "versionCode":  14,
-    "versionName":  "1.8.4",
-    "apkUrl":  "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.8.4/app-debug.apk",
-    "notes":  "Stratagèmes de base repliés, fiches V11, correctifs Orks et nombreux bugs corrigés"
+    "versionCode":  15,
+    "versionName":  "1.8.5",
+    "apkUrl":  "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.8.5/app-debug.apk",
+    "notes":  "Règles et stratagèmes repliables et plus lisibles pour les 6 armées"
 }
