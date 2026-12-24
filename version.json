@@ -1,6 +1,6 @@
 {
-    "versionCode":  15,
-    "versionName":  "1.8.5",
-    "apkUrl":  "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.8.5/app-debug.apk",
-    "notes":  "Règles et stratagèmes repliables et plus lisibles pour les 6 armées"
+    "versionCode":  16,
+    "versionName":  "1.8.6",
+    "apkUrl":  "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.8.6/app-debug.apk",
+    "notes":  "Nouvel affichage « Tour de jeu » à choisir dans Outils › Affichage"
 }
