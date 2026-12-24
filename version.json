@@ -1,6 +1,6 @@
 {
-    "versionCode":  16,
-    "versionName":  "1.8.6",
-    "apkUrl":  "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.8.6/app-debug.apk",
-    "notes":  "Nouvel affichage « Tour de jeu » à choisir dans Outils › Affichage"
+    "versionCode":  17,
+    "versionName":  "1.8.7",
+    "apkUrl":  "https://github.com/JimmyCHapelle/AppBLoodledger/releases/download/v1.8.7/app-debug.apk",
+    "notes":  "Nouvel affichage « Deck » à choisir dans Outils › Affichage"
 }
